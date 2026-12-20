@@ -3,134 +3,121 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ЗЕРНО · кафе</title>
-  <!-- Подключаем стили -->
+  <title>ЗЕРНО — Кофейня</title>
   <link rel="stylesheet" href="style.css">
-  <!-- Шрифты (гугл) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Шапка -->
-  <header class="header">
-    <div class="container header__container">
-      <a href="#" class="logo">ЗЕРНО</a>
+  <header class="hero-gray">
+    <div class="container">
       <nav class="nav">
-        <a href="#about">О нас</a>
-        <a href="#menu">Меню</a>
-        <a href="#contact">Контакты</a>
+        <b>ЗЕРНО</b>
+        <div><a href="#menu">Меню</a> <a href="#book">Бронь</a> <a href="#db">База</a></div>
       </nav>
-      <a href="tel:+79991234567" class="phone">+7 (999) 123-45-67</a>
+      <h1>Кофейня «ЗЕРНО»</h1>
+      <p>Свежая обжарка и предзаказ десертов к вашему столику.</p>
+      <a href="#book" class="btn">Забронировать</a>
     </div>
   </header>
 
-  <!-- Главный экран -->
-  <section class="hero">
-    <div class="container hero__container">
-      <div class="hero__content">
-        <span class="hero__badge">с 2012 года</span>
-        <h1 class="hero__title">Кафе <br><span>ЗЕРНО</span></h1>
-        <p class="hero__text">Домашняя кухня, свежий хлеб и кофе, который согревает. Заходите завтракать, обедать и просто быть собой.</p>
-        <div class="hero__actions">
-          <a href="#menu" class="btn btn--primary">Смотреть меню</a>
-          <a href="#contact" class="btn btn--outline">Забронировать стол</a>
-        </div>
-      </div>
-      <div class="hero__image">
-        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1000&auto=format&fit=crop" alt="Интерьер кафе Зерно">
-      </div>
-    </div>
-  </section>
-
-  <!-- О нас -->
-  <section id="about" class="about">
-    <div class="container about__container">
-      <div class="about__image">
-        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000&auto=format&fit=crop" alt="Свежая выпечка">
-      </div>
-      <div class="about__content">
-        <h2 class="section-title">Немного о нас</h2>
-        <p class="about__text">«ЗЕРНО» — это маленькое кафе с большой душой. Мы печём хлеб каждое утро, варим кофе на зерне собственной обжарки и готовим простые, но честные блюда из фермерских продуктов.</p>
-        <p class="about__text">У нас можно сидеть часами с ноутбуком, встречаться с друзьями или просто наблюдать за жизнью улицы через большое окно.</p>
-        <div class="about__stats">
-          <div class="stat">
-            <span class="stat__number">12</span>
-            <span class="stat__label">лет на кухне</span>
-          </div>
-          <div class="stat">
-            <span class="stat__number">40+</span>
-            <span class="stat__label">блюд в меню</span>
-          </div>
-          <div class="stat">
-            <span class="stat__number">7</span>
-            <span class="stat__label">видов хлеба</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Меню (кратко) -->
-  <section id="menu" class="menu">
+  <section id="menu" class="bg-latte">
     <div class="container">
-      <h2 class="section-title section-title--center">Что попробовать</h2>
-      <div class="menu__grid">
-        <div class="menu-card">
-          <h3 class="menu-card__title">Завтраки</h3>
-          <p class="menu-card__desc">Сырники, овсянка, скрэмбл, тосты с авокадо</p>
-          <span class="menu-card__price">от 280 ₽</span>
-        </div>
-        <div class="menu-card">
-          <h3 class="menu-card__title">Выпечка</h3>
-          <p class="menu-card__desc">Круассаны, булочки с корицей, тарты, хлеб на закваске</p>
-          <span class="menu-card__price">от 120 ₽</span>
-        </div>
-        <div class="menu-card">
-          <h3 class="menu-card__title">Кофе и напитки</h3>
-          <p class="menu-card__desc">Фильтр, эспрессо, капучино, матча, домашние лимонады</p>
-          <span class="menu-card__price">от 150 ₽</span>
-        </div>
-      </div>
-      <div class="menu__action">
-        <a href="#" class="btn btn--primary">Полное меню (PDF)</a>
-      </div>
+      <h2>Десерты и кофе</h2>
+      <div class="grid" id="menu-list"></div>
     </div>
   </section>
 
-  <!-- Контакты -->
-  <section id="contact" class="contact">
-    <div class="container contact__container">
-      <div class="contact__info">
-        <h2 class="section-title">Ждём в гости</h2>
-        <p class="contact__text"><strong>Адрес:</strong> ул. Пшеничная, 12, Москва</p>
-        <p class="contact__text"><strong>Часы работы:</strong> пн–пт 8:00–22:00, сб–вс 9:00–23:00</p>
-        <p class="contact__text"><strong>Телефон:</strong> <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
-        <p class="contact__text"><strong>Почта:</strong> <a href="mailto:hello@zerno.cafe">hello@zerno.cafe</a></p>
-        <div class="socials">
-          <a href="#" aria-label="Telegram">TG</a>
-          <a href="#" aria-label="VK">VK</a>
-          <a href="#" aria-label="Instagram">IG</a>
+  <section id="book" class="bg-roast">
+    <div class="container">
+      <h2>Бронирование и предзаказ</h2>
+      <form id="form" class="box">
+        <input id="name" placeholder="Ваше имя" required>
+        <div class="row">
+          <input id="phone" type="tel" placeholder="Телефон" required>
+          <select id="guests"><option>1 гость</option><option selected>2 гостя</option><option>4 гостя</option></select>
         </div>
-      </div>
-      <div class="contact__map">
-        <!-- Заглушка карты (можно вставить iframe яндекс/гугл карт) -->
-        <div class="map-placeholder">
-          <span>📍 Мы здесь</span>
-          <p>ул. Пшеничная, 12</p>
+        <div class="row">
+          <input id="date" type="date" required>
+          <select id="time"><option>10:00</option><option>14:00</option><option>18:00</option><option>20:00</option></select>
         </div>
-      </div>
+        <div class="cart">
+          <div id="cart-items">Десерты не выбраны</div>
+          <b>Итого: <span id="total">0</span> ₽</b>
+        </div>
+        <button class="btn full">Подтвердить бронь</button>
+      </form>
     </div>
   </section>
 
-  <!-- Футер -->
-  <footer class="footer">
-    <div class="container footer__container">
-      <span class="logo">ЗЕРНО</span>
-      <span class="footer__copy">© 2025 кафе «ЗЕРНО». Все права защищены.</span>
+  <section id="db" class="bg-espresso">
+    <div class="container">
+      <div class="row-sb">
+        <h2>База броней</h2>
+        <button id="clear" class="btn-out">Очистить</button>
+      </div>
+      <table>
+        <thead><tr><th>ID</th><th>Гость</th><th>Время</th><th>Предзаказ</th><th>Сумма</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
     </div>
-  </footer>
+  </section>
 
+  <script>
+    const MENU = [
+      { id: 1, name: 'Медовик', price: 320 },
+      { id: 2, name: 'Миндальный круассан', price: 280 },
+      { id: 3, name: 'Чизкейк Сан-Себастьян', price: 390 },
+      { id: 4, name: 'Капучино ЗЕРНО', price: 240 }
+    ];
+    let cart = [];
+    const $ = id => document.getElementById(id);
+    $('date').valueAsDate = new Date();
+
+    $('menu-list').innerHTML = MENU.map(i => `
+      <div class="card"><b>${i.name}</b><div class="row-sb"><span>${i.price} ₽</span>
+      <button onclick="add(${i.id})">+ К столу</button></div></div>`).join('');
+
+    window.add = id => {
+      const item = cart.find(x => x.id === id);
+      item ? item.q++ : cart.push({ ...MENU.find(x => x.id === id), q: 1 });
+      renderCart();
+    };
+    window.rem = id => { cart = cart.filter(x => x.id !== id); renderCart(); };
+
+    function renderCart() {
+      $('cart-items').innerHTML = cart.length
+        ? cart.map(i => `<div>${i.name} ×${i.q} <a href="#!" onclick="rem(${i.id})">✕</a></div>`).join('')
+        : 'Десерты не выбраны';
+      $('total').textContent = cart.reduce((s, i) => s + i.price * i.q, 0);
+    }
+
+    const getDB = () => JSON.parse(localStorage.getItem('zerno_db') || '[]');
+    const saveDB = d => { localStorage.setItem('zerno_db', JSON.stringify(d)); renderDB(); };
+
+    function renderDB() {
+      const db = getDB();
+      $('rows').innerHTML = db.length ? db.map(r => `<tr>
+        <td>#${r.id}</td><td>${r.name} (${r.guests})<br><small>${r.phone}</small></td>
+        <td>${r.date} ${r.time}</td><td>${r.items}</td><td>${r.sum} ₽</td>
+        <td><button onclick="del(${r.id})">✕</button></td></tr>`).join('')
+        : '<tr><td colspan="6">Записей пока нет</td></tr>';
+    }
+    window.del = id => saveDB(getDB().filter(x => x.id !== id));
+
+    $('form').onsubmit = e => {
+      e.preventDefault();
+      const db = getDB();
+      db.unshift({
+        id: Math.floor(1000 + Math.random() * 9000),
+        name: $('name').value, phone: $('phone').value, guests: $('guests').value,
+        date: $('date').value, time: $('time').value,
+        items: cart.map(i => `${i.name} ×${i.q}`).join(', ') || 'Без десертов',
+        sum: $('total').textContent
+      });
+      saveDB(db); e.target.reset(); $('date').valueAsDate = new Date(); cart = []; renderCart();
+    };
+    $('clear').onclick = () => confirm('Очистить базу?') && saveDB([]);
+    renderDB();
+  </script>
 </body>
 </html>
