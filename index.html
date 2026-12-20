@@ -1,123 +1,91 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ЗЕРНО — Кофейня</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <header class="hero-gray">
-    <div class="container">
-      <nav class="nav">
-        <b>ЗЕРНО</b>
-        <div><a href="#menu">Меню</a> <a href="#book">Бронь</a> <a href="#db">База</a></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Расписание · П-21</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="logo">Расписание · П-21</p>
+      <nav class="site-nav" aria-label="Разделы страницы">
+        <a href="#schedule">Пары</a>
+        <a href="#notes">Заметки</a>
+        <a href="#contacts">Контакты</a>
       </nav>
-      <h1>Кофейня «ЗЕРНО»</h1>
-      <p>Свежая обжарка и предзаказ десертов к вашему столику.</p>
-      <a href="#book" class="btn">Забронировать</a>
-    </div>
-  </header>
+    </header>
 
-  <section id="menu" class="bg-latte">
-    <div class="container">
-      <h2>Десерты и кофе</h2>
-      <div class="grid" id="menu-list"></div>
-    </div>
+    <main class="site-main" id="schedule">
+      <h1>Неделя 1–7 декабря</h1>
+      <p>Макет на Flex: шапка, навигация, основной блок, подвал.</p>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <p>Иван Иванов · группа П-21 · 2026/2027</p>
+    </footer>
+  </body>
+</html><main class="site-main" id="schedule">
+  <h1>Неделя 1–7 декабря</h1>
+  <p class="lead">Макет на Flex: шапка, навигация, основной блок, подвал.</p>
+
+  <nav class="days" aria-label="Дни недели">
+    <a href="#mon">Пн</a>
+    <a href="#tue">Вт</a>
+    <a href="#wed">Ср</a>
+    <a href="#thu">Чт</a>
+    <a href="#fri">Пт</a>
+  </nav>
+
+  <section class="schedule" aria-label="Расписание пар">
+    <!-- карточки дней добавим на следующем шаге -->
   </section>
 
-  <section id="book" class="bg-roast">
-    <div class="container">
-      <h2>Бронирование и предзаказ</h2>
-      <form id="form" class="box">
-        <input id="name" placeholder="Ваше имя" required>
-        <div class="row">
-          <input id="phone" type="tel" placeholder="Телефон" required>
-          <select id="guests"><option>1 гость</option><option selected>2 гостя</option><option>4 гостя</option></select>
-        </div>
-        <div class="row">
-          <input id="date" type="date" required>
-          <select id="time"><option>10:00</option><option>14:00</option><option>18:00</option><option>20:00</option></select>
-        </div>
-        <div class="cart">
-          <div id="cart-items">Десерты не выбраны</div>
-          <b>Итого: <span id="total">0</span> ₽</b>
-        </div>
-        <button class="btn full">Подтвердить бронь</button>
-      </form>
-    </div>
+  <section id="notes" class="notes">
+    <h2>Заметки</h2>
+    <p>Не забыть: сдать скрин <code>git log --oneline</code>.</p>
   </section>
+</main><section class="schedule" aria-label="Расписание пар">
+  <article class="day-card" id="mon">
+    <h2>Понедельник</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Алгоритмизация</li>
+      <li><span class="time">10:45</span> Английский язык</li>
+      <li><span class="time">12:30</span> Физкультура</li>
+    </ul>
+  </article>
 
-  <section id="db" class="bg-espresso">
-    <div class="container">
-      <div class="row-sb">
-        <h2>База броней</h2>
-        <button id="clear" class="btn-out">Очистить</button>
-      </div>
-      <table>
-        <thead><tr><th>ID</th><th>Гость</th><th>Время</th><th>Предзаказ</th><th>Сумма</th><th></th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-  </section>
+  <article class="day-card" id="tue">
+    <h2>Вторник</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Базы данных</li>
+      <li><span class="time">10:45</span> Веб-вёрстка</li>
+    </ul>
+  </article>
 
-  <script>
-    const MENU = [
-      { id: 1, name: 'Медовик', price: 320 },
-      { id: 2, name: 'Миндальный круассан', price: 280 },
-      { id: 3, name: 'Чизкейк Сан-Себастьян', price: 390 },
-      { id: 4, name: 'Капучино ЗЕРНО', price: 240 }
-    ];
-    let cart = [];
-    const $ = id => document.getElementById(id);
-    $('date').valueAsDate = new Date();
+  <article class="day-card" id="wed">
+    <h2>Среда</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Математика</li>
+      <li><span class="time">10:45</span> Операционные системы</li>
+      <li><span class="time">12:30</span> Проектная деятельность</li>
+    </ul>
+  </article>
 
-    $('menu-list').innerHTML = MENU.map(i => `
-      <div class="card"><b>${i.name}</b><div class="row-sb"><span>${i.price} ₽</span>
-      <button onclick="add(${i.id})">+ К столу</button></div></div>`).join('');
+  <article class="day-card" id="thu">
+    <h2>Четверг</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Git и командная работа</li>
+      <li><span class="time">10:45</span> Веб-вёрстка (лаба)</li>
+    </ul>
+  </article>
 
-    window.add = id => {
-      const item = cart.find(x => x.id === id);
-      item ? item.q++ : cart.push({ ...MENU.find(x => x.id === id), q: 1 });
-      renderCart();
-    };
-    window.rem = id => { cart = cart.filter(x => x.id !== id); renderCart(); };
-
-    function renderCart() {
-      $('cart-items').innerHTML = cart.length
-        ? cart.map(i => `<div>${i.name} ×${i.q} <a href="#!" onclick="rem(${i.id})">✕</a></div>`).join('')
-        : 'Десерты не выбраны';
-      $('total').textContent = cart.reduce((s, i) => s + i.price * i.q, 0);
-    }
-
-    const getDB = () => JSON.parse(localStorage.getItem('zerno_db') || '[]');
-    const saveDB = d => { localStorage.setItem('zerno_db', JSON.stringify(d)); renderDB(); };
-
-    function renderDB() {
-      const db = getDB();
-      $('rows').innerHTML = db.length ? db.map(r => `<tr>
-        <td>#${r.id}</td><td>${r.name} (${r.guests})<br><small>${r.phone}</small></td>
-        <td>${r.date} ${r.time}</td><td>${r.items}</td><td>${r.sum} ₽</td>
-        <td><button onclick="del(${r.id})">✕</button></td></tr>`).join('')
-        : '<tr><td colspan="6">Записей пока нет</td></tr>';
-    }
-    window.del = id => saveDB(getDB().filter(x => x.id !== id));
-
-    $('form').onsubmit = e => {
-      e.preventDefault();
-      const db = getDB();
-      db.unshift({
-        id: Math.floor(1000 + Math.random() * 9000),
-        name: $('name').value, phone: $('phone').value, guests: $('guests').value,
-        date: $('date').value, time: $('time').value,
-        items: cart.map(i => `${i.name} ×${i.q}`).join(', ') || 'Без десертов',
-        sum: $('total').textContent
-      });
-      saveDB(db); e.target.reset(); $('date').valueAsDate = new Date(); cart = []; renderCart();
-    };
-    $('clear').onclick = () => confirm('Очистить базу?') && saveDB([]);
-    renderDB();
-  </script>
-</body>
-</html>
+  <article class="day-card" id="fri">
+    <h2>Пятница</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> История</li>
+      <li><span class="time">10:45</span> Консультация</li>
+    </ul>
+  </article>
+</section><footer class="site-footer" id="contacts">
+  <p>Иван Иванов · группа П-21 · 2026/2027</p>
+</footer>

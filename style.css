@@ -1,38 +1,149 @@
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
-body { color: #2b1d14; line-height: 1.5; }
-.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-section, header { padding: 50px 0; }
-h1 { font-size: 36px; margin: 24px 0 10px; }
-h2 { margin-bottom: 20px; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
-/* Верхний серый блок */
-.hero-gray { background: #45484a; color: #f5f5f5; }
-.nav { display: flex; justify-content: space-between; padding-bottom: 20px; border-bottom: 1px solid #666; }
-.nav a { color: #ddd; text-decoration: none; margin-left: 16px; }
-.hero-gray p { color: #ccc; margin-bottom: 24px; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  line-height: 1.45;
+  color: #1e293b;
+  background: #f1f5f9;
 
-/* Оттенки кофейного зерна */
-.bg-latte { background: #efe6dd; }
-.bg-roast { background: #d2b49c; }
-.bg-espresso { background: #4a3525; color: #f5ebe1; }
+  /* страница = колонка: шапка → main → подвал */
+  display: flex;
+  flex-direction: column;
+}
 
-/* Кнопки и карточки */
-.btn, button { background: #6f4e37; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; }
-.btn:hover, button:hover { background: #4e342e; }
-.btn-out { background: transparent; border: 1px solid #d7b89c; }
-.full { width: 100%; font-size: 16px; }
+.site-main {
+  /* main забирает свободное место — footer уезжает вниз */
+  flex: 1;
+  padding: 24px 20px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: #0f172a;
+  color: #f8fafc;
+}
 
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-.card { background: #faf6f2; padding: 18px; border-radius: 10px; border: 1px solid #dccab8; display: flex; flex-direction: column; gap: 12px; }
-.row-sb { display: flex; justify-content: space-between; align-items: center; }
+.logo {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
 
-/* Форма и таблица БД */
-.box { background: #f7efe8; padding: 24px; border-radius: 12px; max-width: 540px; display: flex; flex-direction: column; gap: 12px; }
-.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-input, select { padding: 10px; border: 1px solid #bfa088; border-radius: 6px; width: 100%; }
-.cart { background: #efe3d8; padding: 12px; border-radius: 6px; border-left: 3px solid #6f4e37; font-size: 14px; }
-.cart a { color: #a94442; text-decoration: none; margin-left: 6px; }
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
 
-table { width: 100%; border-collapse: collapse; background: #3b291c; font-size: 14px; }
-th, td { padding: 10px; text-align: left; border-bottom: 1px solid #59402e; }
-th { background: #2e1f14; color: #d7b89c; }
+.site-nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  color: #38bdf8;
+  text-decoration: underline;
+}.lead {
+  margin-top: 0;
+  color: #475569;
+}
+
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.days a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.days a:hover,
+.days a:focus {
+  background: #38bdf8;
+  color: #0f172a;
+}.schedule {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.day-card {
+  flex: 1 1 220px;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.day-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.lessons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lessons li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.time {
+  flex: 0 0 3.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+.notes {
+  margin-top: 28px;
+  padding: 16px;
+  background: #fff7ed;
+  border-radius: 12px;
+  border: 1px solid #fdba74;
+}.site-footer {
+  padding: 14px 20px;
+  background: #0f172a;
+  color: #94a3b8;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
