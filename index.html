@@ -1,94 +1,136 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Расписание · П-21</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <p class="logo">Расписание · П-21</p>
-      <nav class="site-nav" aria-label="Разделы страницы">
-        <a href="#schedule">Пары</a>
-        <a href="#notes">Заметки</a>
-        <a href="#contacts">Контакты</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЗЕРНО · кафе</title>
+  <!-- Подключаем стили -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Шрифты (гугл) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo">ЗЕРНО</a>
+      <nav class="nav">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#contact">Контакты</a>
       </nav>
-    </header>
+      <a href="tel:+79991234567" class="phone">+7 (999) 123-45-67</a>
+    </div>
+  </header>
 
-    <main class="site-main" id="schedule">
-      <h1>Неделя 1–7 декабря</h1>
-      <p>Макет на Flex: шапка, навигация, основной блок, подвал.</p>
-    </main>
+  <!-- Главный экран -->
+  <section class="hero">
+    <div class="container hero__container">
+      <div class="hero__content">
+        <span class="hero__badge">с 2012 года</span>
+        <h1 class="hero__title">Кафе <br><span>ЗЕРНО</span></h1>
+        <p class="hero__text">Домашняя кухня, свежий хлеб и кофе, который согревает. Заходите завтракать, обедать и просто быть собой.</p>
+        <div class="hero__actions">
+          <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+          <a href="#contact" class="btn btn--outline">Забронировать стол</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1000&auto=format&fit=crop" alt="Интерьер кафе Зерно">
+      </div>
+    </div>
+  </section>
 
-    <footer class="site-footer" id="contacts">
-      <p>Иван Иванов · группа П-21 · 2026/2027</p>
-    </footer>
-  </body>
+  <!-- О нас -->
+  <section id="about" class="about">
+    <div class="container about__container">
+      <div class="about__image">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000&auto=format&fit=crop" alt="Свежая выпечка">
+      </div>
+      <div class="about__content">
+        <h2 class="section-title">Немного о нас</h2>
+        <p class="about__text">«ЗЕРНО» — это маленькое кафе с большой душой. Мы печём хлеб каждое утро, варим кофе на зерне собственной обжарки и готовим простые, но честные блюда из фермерских продуктов.</p>
+        <p class="about__text">У нас можно сидеть часами с ноутбуком, встречаться с друзьями или просто наблюдать за жизнью улицы через большое окно.</p>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__number">12</span>
+            <span class="stat__label">лет на кухне</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">40+</span>
+            <span class="stat__label">блюд в меню</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">7</span>
+            <span class="stat__label">видов хлеба</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Меню (кратко) -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <h2 class="section-title section-title--center">Что попробовать</h2>
+      <div class="menu__grid">
+        <div class="menu-card">
+          <h3 class="menu-card__title">Завтраки</h3>
+          <p class="menu-card__desc">Сырники, овсянка, скрэмбл, тосты с авокадо</p>
+          <span class="menu-card__price">от 280 ₽</span>
+        </div>
+        <div class="menu-card">
+          <h3 class="menu-card__title">Выпечка</h3>
+          <p class="menu-card__desc">Круассаны, булочки с корицей, тарты, хлеб на закваске</p>
+          <span class="menu-card__price">от 120 ₽</span>
+        </div>
+        <div class="menu-card">
+          <h3 class="menu-card__title">Кофе и напитки</h3>
+          <p class="menu-card__desc">Фильтр, эспрессо, капучино, матча, домашние лимонады</p>
+          <span class="menu-card__price">от 150 ₽</span>
+        </div>
+      </div>
+      <div class="menu__action">
+        <a href="#" class="btn btn--primary">Полное меню (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contact" class="contact">
+    <div class="container contact__container">
+      <div class="contact__info">
+        <h2 class="section-title">Ждём в гости</h2>
+        <p class="contact__text"><strong>Адрес:</strong> ул. Пшеничная, 12, Москва</p>
+        <p class="contact__text"><strong>Часы работы:</strong> пн–пт 8:00–22:00, сб–вс 9:00–23:00</p>
+        <p class="contact__text"><strong>Телефон:</strong> <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+        <p class="contact__text"><strong>Почта:</strong> <a href="mailto:hello@zerno.cafe">hello@zerno.cafe</a></p>
+        <div class="socials">
+          <a href="#" aria-label="Telegram">TG</a>
+          <a href="#" aria-label="VK">VK</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+      <div class="contact__map">
+        <!-- Заглушка карты (можно вставить iframe яндекс/гугл карт) -->
+        <div class="map-placeholder">
+          <span>📍 Мы здесь</span>
+          <p>ул. Пшеничная, 12</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <span class="logo">ЗЕРНО</span>
+      <span class="footer__copy">© 2025 кафе «ЗЕРНО». Все права защищены.</span>
+    </div>
+  </footer>
+
+</body>
 </html>
-<main class="site-main" id="schedule">
-  <h1>Неделя 1–7 декабря</h1>
-  <p class="lead">Макет на Flex: шапка, навигация, основной блок, подвал.</p>
-
-  <nav class="days" aria-label="Дни недели">
-    <a href="#mon">Пн</a>
-    <a href="#tue">Вт</a>
-    <a href="#wed">Ср</a>
-    <a href="#thu">Чт</a>
-    <a href="#fri">Пт</a>
-  </nav>
-
-  <section class="schedule" aria-label="Расписание пар">
-    <!-- карточки дней добавим на следующем шаге -->
-  </section>
-
-  <section id="notes" class="notes">
-    <h2>Заметки</h2>
-    <p>Не забыть: сдать скрин <code>git log --oneline</code>.</p>
-  </section>
-</main>
-<section class="schedule" aria-label="Расписание пар">
-  <article class="day-card" id="mon">
-    <h2>Понедельник</h2>
-    <ul class="lessons">
-      <li><span class="time">09:00</span> Алгоритмизация</li>
-      <li><span class="time">10:45</span> Английский язык</li>
-      <li><span class="time">12:30</span> Физкультура</li>
-    </ul>
-  </article>
-
-  <article class="day-card" id="tue">
-    <h2>Вторник</h2>
-    <ul class="lessons">
-      <li><span class="time">09:00</span> Базы данных</li>
-      <li><span class="time">10:45</span> Веб-вёрстка</li>
-    </ul>
-  </article>
-
-  <article class="day-card" id="wed">
-    <h2>Среда</h2>
-    <ul class="lessons">
-      <li><span class="time">09:00</span> Математика</li>
-      <li><span class="time">10:45</span> Операционные системы</li>
-      <li><span class="time">12:30</span> Проектная деятельность</li>
-    </ul>
-  </article>
-
-  <article class="day-card" id="thu">
-    <h2>Четверг</h2>
-    <ul class="lessons">
-      <li><span class="time">09:00</span> Git и командная работа</li>
-      <li><span class="time">10:45</span> Веб-вёрстка (лаба)</li>
-    </ul>
-  </article>
-
-  <article class="day-card" id="fri">
-    <h2>Пятница</h2>
-    <ul class="lessons">
-      <li><span class="time">09:00</span> История</li>
-      <li><span class="time">10:45</span> Консультация</li>
-    </ul>
-  </article>
-</section>
-<footer class="site-footer" id="contacts">
-  <p>Иван Иванов · группа П-21 · 2026/2027</p>
-</footer>
