@@ -9,8 +9,8 @@ body {
   min-height: 100vh;
   font-family: system-ui, sans-serif;
   line-height: 1.45;
-  color: #1e293b;
-  background: #f1f5f9;
+  color: #3e2c23;
+  background: #f5ebe0;
 
   /* страница = колонка: шапка → main → подвал */
   display: flex;
@@ -24,15 +24,17 @@ body {
   max-width: 960px;
   width: 100%;
   margin: 0 auto;
-}.site-header {
+}
+
+.site-header {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   padding: 14px 20px;
-  background: #0f172a;
-  color: #f8fafc;
+  background: #4b2e1e;
+  color: #f5ebe0;
 }
 
 .logo {
@@ -48,17 +50,19 @@ body {
 }
 
 .site-nav a {
-  color: #e2e8f0;
+  color: #e6d5c3;
   text-decoration: none;
 }
 
 .site-nav a:hover,
 .site-nav a:focus {
-  color: #38bdf8;
+  color: #d4a373;
   text-decoration: underline;
-}.lead {
+}
+
+.lead {
   margin-top: 0;
-  color: #475569;
+  color: #6b4f3a;
 }
 
 .days {
@@ -75,17 +79,19 @@ body {
   min-width: 44px;
   padding: 8px 12px;
   border-radius: 8px;
-  background: #e2e8f0;
-  color: #0f172a;
+  background: #e6d5c3;
+  color: #3e2c23;
   text-decoration: none;
   font-weight: 600;
 }
 
 .days a:hover,
 .days a:focus {
-  background: #38bdf8;
-  color: #0f172a;
-}.schedule {
+  background: #d4a373;
+  color: #3e2c23;
+}
+
+.schedule {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
@@ -93,8 +99,8 @@ body {
 
 .day-card {
   flex: 1 1 220px;
-  background: #fff;
-  border: 1px solid #cbd5e1;
+  background: #fffaf3;
+  border: 1px solid #d9c2a8;
   border-radius: 12px;
   padding: 16px;
 }
@@ -102,7 +108,7 @@ body {
 .day-card h2 {
   margin: 0 0 12px;
   font-size: 1.1rem;
-  color: #0f172a;
+  color: #4b2e1e;
 }
 
 .lessons {
@@ -119,7 +125,7 @@ body {
   gap: 10px;
   align-items: baseline;
   padding: 8px 10px;
-  background: #f8fafc;
+  background: #f5ebe0;
   border-radius: 8px;
 }
 
@@ -127,19 +133,21 @@ body {
   flex: 0 0 3.5rem;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
-  color: #0369a1;
+  color: #8b5e34;
 }
 
 .notes {
   margin-top: 28px;
   padding: 16px;
-  background: #fff7ed;
+  background: #f0dfc8;
   border-radius: 12px;
-  border: 1px solid #fdba74;
-}.site-footer {
+  border: 1px solid #d4a373;
+}
+
+.site-footer {
   padding: 14px 20px;
-  background: #0f172a;
-  color: #94a3b8;
+  background: #4b2e1e;
+  color: #c9b29b;
   text-align: center;
   font-size: 0.95rem;
 }
